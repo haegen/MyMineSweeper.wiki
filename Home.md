@@ -32,5 +32,3 @@ Markieren Sie die Minen. Wenn Sie annehmen, dass sich hinter einem Feld eine Min
 Studieren Sie die Muster. Wenn in drei aufeinander folgenden Feldern die Zahlen 2-3-2 angezeigt werden, dann befinden sich neben dieser Reihe wahrscheinlich drei Minen hintereinander. Wenn in einem Feld die Zahl 8 angezeigt wird, enthält jedes der angrenzenden Felder eine Mine.
 
 Sie wissen nicht, auf welches Feld Sie als Nächstes klicken sollen? Stoßen Sie in unerforschtes Gelände vor. Es ist besser, in die Mitte einer Fläche nicht markierter Felder zu klicken als in einen Bereich, von dem Sie annehmen, dass sich dort Minen befinden könnten.
-
-Nachfolgend ein Beispiel eines gelösten Minenfeldes. Anhand der einzelnen Zahlen bei den Feldern können Sie die Markierungslogik nachvollziehen.
